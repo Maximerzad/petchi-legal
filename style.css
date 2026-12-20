@@ -1,0 +1,12 @@
+:root { --creme: #FFF8F2; --encre: #3B2F3A; --encre-douce: #7A6B78; --rose: #F7A8C0; --rose-fonce: #E8789B; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--creme); color: var(--encre); font: 500 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+header span { font-weight: 800; font-size: 22px; }
+.paw { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--rose), var(--rose-fonce)); }
+h1 { font-weight: 900; font-size: clamp(30px, 6vw, 42px); line-height: 1.15; margin: 0 0 8px; }
+h2 { font-weight: 800; font-size: 21px; margin: 36px 0 8px; }
+.maj { color: var(--encre-douce); margin: 0 0 32px; }
+a { color: var(--encre); text-decoration-color: var(--rose-fonce); text-underline-offset: 3px; }
+.note { background: #fff; border-radius: 24px; padding: 18px 22px; box-shadow: 0 10px 30px rgb(232 120 155 / .18); }
